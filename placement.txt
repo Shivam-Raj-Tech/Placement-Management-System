@@ -24,3 +24,7 @@ Eligibility Validation
 ----------------------
 Rule 1 : CGPA must be at least 6.0
 Rule 2 : Backlogs must be 0
+
+Application Status Tracking
+---------------------------
+Status Flow : Applied -> Shortlisted -> Interviewed -> Selected / Rejected

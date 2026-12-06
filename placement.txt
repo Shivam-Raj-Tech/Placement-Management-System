@@ -18,3 +18,4 @@ Round 3 : HR Interview
 Application Rules
 -----------------
 Resume Required : Yes
+Offer Limit     : One offer per student

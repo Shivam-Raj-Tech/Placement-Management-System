@@ -1,0 +1,24 @@
+STUDENT MODULE - Registration and Profile
+=========================================
+Roll No        : CS101
+Phone          : 90000-00001
+Name           : Aarav Mehta
+Branch         : Computer Science
+Semester       : 5
+
+Academic Details
+----------------
+CGPA           : 7.5
+Backlogs       : 0
+Eligibility Status : Pending
+
+Skills
+------
+Python, SQL
+Projects       : 2
+Certifications : 1
+
+Preferences
+-----------
+Preferred Role : Software Engineer
+Preferred City : Hyderabad

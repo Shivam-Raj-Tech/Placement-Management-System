@@ -19,3 +19,8 @@ Application Rules
 -----------------
 Resume Required : Yes
 Offer Limit     : One offer per student
+
+Eligibility Validation
+----------------------
+Rule 1 : CGPA must be at least 6.0
+Rule 2 : Backlogs must be 0

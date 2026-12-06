@@ -1,4 +1,4 @@
-# Placement Management System
+# Placement Management System - Company Jobs Module
 A college placement management system with student, company and placement modules.
 
 ## Modules

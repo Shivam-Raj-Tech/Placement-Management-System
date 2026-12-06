@@ -1,0 +1,16 @@
+PLACEMENT MODULE - Applications and Eligibility
+===============================================
+Application Deadline : 31-02-2027
+Application Mode     : Online
+Max Applications     : 3 per student
+
+Eligibility Criteria
+--------------------
+Minimum CGPA   : 6.0
+Max Backlogs   : 0
+
+Drive Rounds
+------------
+Round 1 : Aptitude Test
+Round 2 : Technical Interview
+Round 3 : HR Interview

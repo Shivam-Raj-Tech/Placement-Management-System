@@ -28,3 +28,7 @@ Rule 2 : Backlogs must be 0
 Application Status Tracking
 ---------------------------
 Status Flow : Applied -> Shortlisted -> Interviewed -> Selected / Rejected
+
+Duplicate Application Check
+---------------------------
+A student cannot apply twice to the same company drive.

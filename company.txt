@@ -1,0 +1,6 @@
+COMPANY MODULE - Company Registration
+=====================================
+Company Name   : TechNova Solutions
+Industry       : Information Technology
+HR Contact     : hr@technova.example
+Visit Date     : 15-03-2027

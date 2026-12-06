@@ -1,0 +1,4 @@
+NOTIFICATION MODULE
+===================
+- Email students when a new job posting is published
+- Notify students when application status changes

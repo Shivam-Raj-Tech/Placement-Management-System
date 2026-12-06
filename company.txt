@@ -4,3 +4,15 @@ Company Name   : TechNova Solutions
 Industry       : Information Technology
 HR Contact     : hr@technova.example
 Visit Date     : 15-03-2027
+
+Job Posting 1
+-------------
+Title    : Software Engineer
+Package  : 6 LPA
+Location : Bengaluru
+
+Job Posting 2
+-------------
+Title    : Data Analyst
+Package  : 5 LPA
+Location : Pune

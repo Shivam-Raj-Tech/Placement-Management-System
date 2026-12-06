@@ -14,3 +14,7 @@ Drive Rounds
 Round 1 : Aptitude Test
 Round 2 : Technical Interview
 Round 3 : HR Interview
+
+Application Rules
+-----------------
+Resume Required : Yes

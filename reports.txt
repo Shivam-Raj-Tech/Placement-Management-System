@@ -1,3 +1,4 @@
 PLACEMENT REPORTS
 =================
 Report 1 : Department-wise placement count
+Report 2 : Company-wise offer count

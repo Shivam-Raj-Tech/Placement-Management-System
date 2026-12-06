@@ -10,7 +10,7 @@ Academic Details
 ----------------
 CGPA           : 7.5
 Backlogs       : 0
-Eligibility Status : Pending
+Eligibility Status : Eligible
 
 Skills
 ------

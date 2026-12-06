@@ -16,3 +16,9 @@ Job Posting 2
 Title    : Data Analyst
 Package  : 5 LPA
 Location : Pune
+
+Job Posting 3
+-------------
+Title    : Cloud Engineer
+Package  : 8 LPA
+Location : Chennai

@@ -6,7 +6,7 @@ Max Applications     : 3 per student
 
 Eligibility Criteria
 --------------------
-Minimum CGPA   : 2.0
+Minimum CGPA   : 6.0
 Max Backlogs   : 0
 
 Drive Rounds

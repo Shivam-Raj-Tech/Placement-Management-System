@@ -1,0 +1,5 @@
+DEVELOPER NOTES
+===============
+- Use meaningful commit messages
+- Create one branch per feature
+- Never commit passwords or tokens

@@ -10,3 +10,9 @@ Job Posting 1
 Title    : Software Engineer
 Package  : 6 LPA
 Location : Bengaluru
+
+Job Posting 2
+-------------
+Title    : Data Analyst
+Package  : 5 LPA
+Location : Pune

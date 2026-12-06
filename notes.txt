@@ -3,3 +3,4 @@ DEVELOPER NOTES (Release Branch - Feature Team)
 - Use meaningful commit messages
 - Create one branch per feature
 - Never commit passwords or tokens
+- Run all tests before every push

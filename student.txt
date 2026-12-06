@@ -22,3 +22,8 @@ Preferences
 -----------
 Preferred Role : Backend Developer
 Preferred City : Hyderabad
+
+Contact Details
+---------------
+Email          : aarav.mehta@college.example
+Address        : Hostel Block B, Hyderabad

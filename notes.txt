@@ -1,4 +1,4 @@
-DEVELOPER NOTES
+DEVELOPER NOTES (Release Branch)
 ===============
 - Use meaningful commit messages
 - Create one branch per feature

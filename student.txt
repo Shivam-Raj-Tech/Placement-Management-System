@@ -1,7 +1,7 @@
 STUDENT MODULE - Registration and Profile
 =========================================
 Roll No        : CS101
-Phone          : 90000-00001
+Phone          : 98765-43210
 Name           : Aarav Mehta
 Branch         : Computer Science
 Semester       : 5
@@ -20,5 +20,5 @@ Certifications : 1
 
 Preferences
 -----------
-Preferred Role : Software Engineer
+Preferred Role : Backend Developer
 Preferred City : Hyderabad
